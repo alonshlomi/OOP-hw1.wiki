@@ -35,7 +35,7 @@ Object variables:
 Polynom class implements **Polynom_able** interface.
 
 Object variables:
-* _LinkedList<\Monom\> poly_: Polynom represents a Linked List of Monom's.
+* _LinkedList<Monom\> poly_: Polynom represents a Linked List of Monom's.
 
 ### Constructors and methods implemented:
 * _public Polynom()_: Initialize an empty Polynom.
