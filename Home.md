@@ -1,5 +1,5 @@
 # Ex1
-Ex1 is made out of 4 classes: Monom, Polynom, ComplexFunction,Functions_GUI.
+Ex1 is made out of 4 classes: [Monom](#Monom Class), Polynom, ComplexFunction,Functions_GUI.
 
 ## Monom Class
 Monom class implements **function** interface.  
@@ -90,21 +90,21 @@ Object variables:
 Functions_GUI class implements **functions** interface.
 
 Object and static variables:
-* _LinkedList<function\> functions_: Represents a Linked List of functions to be draw.
-* _File f_.
-* _FileReader in_.
-* _FileWriter fw_.
-* _BufferedReader b_.
-* _Color[] Colors_: Contains a list of colors.
+* _**LinkedList<function\> functions**_: Represents a Linked List of functions to be draw.
+* _**File f**_.
+* _**FileReader in**_.
+* _**FileWriter fw**_.
+* _**BufferedReader b**_.
+* _**Color[] Colors**_: Contains a list of colors.
 
 ### Constructors and methods implemented:
-* _public Functions_GUI()_: Initialize an object with empty Linked List of functions.
-* _public Functions_GUI(Collection<? extends function> c)_: Initialize an object with functions given from a _collection_.
-* _Collection interface methods_.
-* _public void initFromFile(String file)_: Initialize function to this object from a given _file_. (Throws IOExepction)
-* _public void saveToFile(String file)_: Save the object's functions on a _file_. (Create new file named "_file_" if isnt exist. Throws IOExpection).
-* _public void drawFunctions(int width, int height, Range rx, Range ry, int resolution)_: Draw the object's function on a graphic window by given parameters.
-* _public void drawFunctions(String json\_file)_: Draw the object's function on a graphic window by given parameters on _json file_.
+* _**public Functions_GUI()**_: Initialize an object with empty Linked List of functions.
+* _**public Functions_GUI(Collection<? extends function> c)**_: Initialize an object with functions given from a _collection_.
+* _**Collection interface methods**_.
+* _**public void initFromFile(String file)**_: Initialize function to this object from a given _file_. (Throws IOExepction)
+* _**public void saveToFile(String file)**_: Save the object's functions on a _file_. (Create new file named "_file_" if isnt exist. Throws IOExpection).
+* _**public void drawFunctions(int width, int height, Range rx, Range ry, int resolution)**_: Draw the object's function on a graphic window by given parameters.
+* _**public void drawFunctions(String json\_file)**_: Draw the object's function on a graphic window by given parameters on _json file_.
 
 #### JsonParam - Inner Class
 Class that recives the parameter from the _json file_.
