@@ -24,7 +24,7 @@ Object variables:
 * _public function copy()_: Returns a function with a deep copy of this Monom.
 
 ### Static functions, Getters and Setters:
-* _public static Comparator<Monom> getComp()_: Returns the comparator between Monom's.
+* _public static Comparator<Monom\> getComp()_: Returns the comparator between Monom's.
 * _public double get_coefficient()_.
 * _private void set_coefficient(double a)_.
 * _private void set_power(int p)_.
@@ -40,6 +40,7 @@ Object variables:
 ### Constructors and methods implemented:
 * _public Polynom()_: Initialize an empty Polynom.
 * _public Polynom(String s)_: Initialize a Polynom from a String such as: "x", "3+1.4X^3-34x".
+* _public double f(double x)_: Computes the y value in x given.
 * _public void add(Monom m1)_: Add m1 to this Polynom, only if its power is equal to this Monom's power, the result saved on this Polynom, then its add it to the Polynom and sort it by the bigger power.
 * _public void subtract(Monom m1)_: Substract m1 from this Polynom, only if its power is equal to this Monom's power, the result saved on this Polynom, then its add it to the Polynom and sort it by the bigger power.
 * _public void multiply(Monom m1)_: Multiply m1 with this Polynom, the result will save on this Polynom.
@@ -51,6 +52,36 @@ Equals between this Polynom and Monom is also valid.
 * _public Polynom_able copy()_: Returns deep copy of this Polynom.
 * _public Polynom_able derivative()_: Returns new Polynom_able contains this Polynom derivative.
 * _public double area(double x0, double x1, double eps)_: Computes Reimann's Integral between x0 and x1 with eps steps.
-* _public Iterator<Monom> iteretor()_: Returns Monom iterator.
+* _public Iterator<Monom\> iteretor()_: Returns Monom iterator.
 * _public String toString()_: Prints the Polynom as "a1x^b1+a2x^b2..anx^bn".
 * _public function initFromString(String s)_: Returns function type object from a given string.
+
+## ComplexFunction Class
+Polynom class implements **complex_function** interface.
+
+Object variables:
+* _function f1_: Represents the left function of this Complex Function (f1).
+* _function f2_: Represents the right function of this Complex Function (f2).
+* _Operation op_: Represents the operation between f1 and f2. (can be Plus/Times/Divide/Max/Min/Comp/None/Error).
+
+### Constructors and methods implemented:
+* _public ComplexFunction()_: Default constructor, Initialize _f1_ as empty Polynom, _f2_ null, and _op_ is None.
+* _public ComplexFunction(function f1)_: Initialize only _f1_ and _op_ is None.
+* _public ComplexFunction(Operation op, function f1,function f2)_: Initialize this Complex Function with given parameters.
+* _public ComplexFunction(String op_str, function f1, function f2)_: Initialize the functions and _op_ is initialized by string. (Such as "mul","plus","div","max","min","comp").
+* _public double f(double x)_: Computes the y value in x given.
+* _public function initFromString(String s)_: Returns function type object from a given string. (Explanation on how it works written in notes in the code itsself).
+* _public function copy()_: Return function with a deep copy of this Complex Function.
+* _public void plus(function f1)_: Add to this ComplexFunction the _f1_ ComplexFunction.
+* _public void mul(function f1)_: Multiply this ComplexFunction with _f1_ ComplexFunction.
+* _public void div(function f1)_: Divide this ComplexFunction with _f1_ ComplexFunction.
+* _public void max(function f1)_: Compute the Maximum between this ComplexFunction and _f1_ ComplexFunction.
+* _public void min(function f1)_: Compute the Minimum between this ComplexFunction and _f1_ ComplexFunction.
+* _public void comp(function f1)_: Wraps the _f1_ ComplexFunction with this ComplexFunction: this.f(f1(x)).
+* _public boolean equals(Object obj)_: Returns true if and only if this ComplexFunction is **logically** equals to _obj_ **and** _obj_ is instance of ComplexFunction. (Cannot compare between ComplexFunction and Polynom/Monom).
+* _public String toString()_: Print the function as: "op(f1,f2)".
+
+### Static functions, Getters and Setters:
+* _public function left()_: Returns the left function. (f1).
+* _public function right()_: Returns the right function. (f2).
+* _public Operation getOp()_: Returns the operation.
