@@ -9,9 +9,9 @@ Object variables:
 * int __power_ which represents the power of the Monom.
 
 ### Constructors and methods implemented:
-* _public Monom(double a, int b)_: Constructor that initialize _a_ as the coefficient and _b_ as the power of the Monom.
-* _public Monom(Monom ot)_: Copy constructor.
-* _public Monom(String s)_: Initialize Monom from a given string.
+* _**public Monom(double a, int b)**_: Constructor that initialize _a_ as the coefficient and _b_ as the power of the Monom.
+* _**public Monom(Monom ot)**_: Copy constructor.
+* _**public Monom(String s)**_: Initialize Monom from a given string.
 * _public Monom derivative()_: Returns Monom which represents this Monom's derivative.
 * _public double f(double x)_: Computes the y value in x given.
 * _public boolean isZero()_: Returns true if and only if the Monom is **logically** equals to 0.
