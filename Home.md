@@ -104,7 +104,7 @@ Object and static variables:
 * _public void initFromFile(String file)_: Initialize function to this object from a given _file_. (Throws IOExepction)
 * _public void saveToFile(String file)_: Save the object's functions on a _file_. (Create new file named "_file_" if isnt exist. Throws IOExpection).
 * _public void drawFunctions(int width, int height, Range rx, Range ry, int resolution)_: Draw the object's function on a graphic window by given parameters.
-* _public void drawFunctions(String json_\file)_: Draw the object's function on a graphic window by given parameters on _json file_.
+* _public void drawFunctions(String json\_file)_: Draw the object's function on a graphic window by given parameters on _json file_.
 
 #### JsonParam - Inner Class
 Class that recives the parameter from the _json file_.
