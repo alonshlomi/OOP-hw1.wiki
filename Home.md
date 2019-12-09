@@ -1,5 +1,5 @@
 # Ex1
-Ex1 is made out of 4 classes: [Monom](#monom) , [Polynom](#polynom), [ComplexFunction](#complexfunction) ,[Functions_GUI](#functions-gui).
+Ex1 is made out of 4 classes: [Monom](#monom) , [Polynom](#polynom), [ComplexFunction](#complexfunction) ,[Functions_GUI](#functions_gui).
 
 ## Monom
 Monom class implements **function** interface.  
