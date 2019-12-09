@@ -1,5 +1,5 @@
 # Ex1
-Ex1 is made out of 4 classes: [Monom](##Monom) , <a herf="##-Polynom-Class">Polynom</a>, [ComplexFunction](#complexfunction) ,Functions_GUI.
+Ex1 is made out of 4 classes: [Monom](#monom) , [Polynom](#polynom), [ComplexFunction](#complexfunction) ,[Functions_GUI](#functions-gui).
 
 ## Monom
 Monom class implements **function** interface.  
@@ -31,7 +31,7 @@ Object variables:
 * _**private static Monom getNewZeroMonom()**_: Returns a zero Monom.
 * _**public double get_power()**_.
 
-## Polynom Class
+## Polynom
 Polynom class implements **Polynom_able** interface.
 
 Object variables:
@@ -86,7 +86,7 @@ Object variables:
 * _**public function right()**_: Returns the right function. (f2).
 * _**public Operation getOp()**_: Returns the operation.
 
-## Functions_GUI Class
+## Functions_GUI
 Functions_GUI class implements **functions** interface.
 
 Object and static variables:
