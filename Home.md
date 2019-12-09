@@ -22,3 +22,11 @@ Object variables:
 * _public String toString()_: Print the Monom as "ax^b". If the power is 1 it returns "ax". If the power is 0 it returns "a". And if the coefficient is zero it returns "0".
 * _public function initFromString(String s)_: Returns function type object from a given string.
 * _public function copy()_: Returns a function with a deep copy of this Monom.
+
+### Static functions, Getters and Setters:
+* _public static Comparator<Monom> getComp()_: Returns the comparator between Monom's.
+* _public double get_coefficient()_.
+* _private void set_coefficient(double a)_.
+* _private void set_power(int p)_.
+* _private static Monom getNewZeroMonom()_: Returns a zero Monom.
+* _public double get_power()_.
