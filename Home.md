@@ -1,5 +1,5 @@
 # Ex1
-Ex1 is made out of 4 classes: [Monom](##Monom) , <a herf="##-Polynom-Class">Polynom</a>, [ComplexFunction](##-ComplexFunction) ,Functions_GUI.
+Ex1 is made out of 4 classes: [Monom](##Monom) , <a herf="##-Polynom-Class">Polynom</a>, [ComplexFunction](#-ComplexFunction) ,Functions_GUI.
 
 ## Monom
 Monom class implements **function** interface.  
@@ -56,7 +56,7 @@ Equals between this Polynom and Monom is also valid.
 * _**public String toString()**_: Prints the Polynom as "a1x^b1+a2x^b2..anx^bn".
 * _**public function initFromString(String s)**_: Returns function type object from a given string.
 
-## ComplexFunction Class
+## ComplexFunction
 ComplexFunction class implements **complex_function** interface.
 
 Object variables:
