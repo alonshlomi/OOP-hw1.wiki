@@ -2,7 +2,7 @@
 Ex1 is made out of 4 classes: Monom, Polynom, ComplexFunction,Functions_GUI.
 
 ## Monom class
-Monom class implements **function** interface.
+Monom class implements **function** interface.  
 Object variables: 
 * double __coefficient_ which represents the coefficient of the Monom.
 * int __power_ which represents the power of the Monom.
