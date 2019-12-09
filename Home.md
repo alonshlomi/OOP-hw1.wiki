@@ -1,7 +1,7 @@
 # Ex1
-Ex1 is made out of 4 classes: [Monom](##-Monom) , <a herf="##-Polynom-Class">Polynom</a>, [ComplexFunction](##-ComplexFunction) ,Functions_GUI.
+Ex1 is made out of 4 classes: [Monom](##Monom) , <a herf="##-Polynom-Class">Polynom</a>, [ComplexFunction](##-ComplexFunction) ,Functions_GUI.
 
-# Monom
+## Monom
 Monom class implements **function** interface.  
 
 Object variables: 
