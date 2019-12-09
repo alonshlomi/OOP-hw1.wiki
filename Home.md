@@ -13,13 +13,13 @@ Object variables:
 * _**public Monom(Monom ot)**_: Copy constructor.
 * _**public Monom(String s)**_: Initialize Monom from a given string.
 * _**public Monom derivative()**_: Returns Monom which represents this Monom's derivative.
-* _**public double f(double x)**_: Computes the y value in x given.
+* _**public double f(double x)**_: Computes the y value in _x_ given.
 * _**public boolean isZero()**_: Returns true if and only if the Monom is **logically** equals to 0.
-* _**public void add(Monom m)**_: Add m to this Monom, only if its power is equal to this Monom's power, the result saved on this Monom.
-* _**public void subtract(Monom m)**_: Subtract m from this Monom, the result saved on this Monom.
-* _**public void multiply(Monom d)**_: Multiply d with this Monom, the result saved on this Monom.
-* _**public boolean equals(Object obj)**_: return true if and only if obj is **logically** equals to this Monom.
-* _**public String toString()**_: Print the Monom as "ax^b". If the power is 1 it returns "ax". If the power is 0 it returns "a". And if the coefficient is zero it returns "0".
+* _**public void add(Monom m)**_: Add _m_ to this Monom, only if its power is equal to this Monom's power, the result saved on this Monom.
+* _**public void subtract(Monom m)**_: Subtract _m_ from this Monom, the result saved on this Monom.
+* _**public void multiply(Monom d)**_: Multiply _d_ with this Monom, the result saved on this Monom.
+* _**public boolean equals(Object obj)**_: return true if and only if _obj_ is **logically** equals to this Monom.
+* _**public String toString()**_: Print the Monom as "_ax^b_". If the power is 1 it returns "_ax_". If the power is 0 it returns "_a_". And if the coefficient is zero it returns "_0_".
 * _**public function initFromString(String s)**_: Returns function type object from a given string.
 * _**public function copy()**_: Returns a function with a deep copy of this Monom.
 
@@ -40,29 +40,29 @@ Object variables:
 ### Constructors and methods implemented:
 * _**public Polynom()**_: Initialize an empty Polynom.
 * _**public Polynom(String s)**_: Initialize a Polynom from a String such as: "x", "3+1.4X^3-34x".
-* _**public double f(double x)**_: Computes the y value in x given.
-* _**public void add(Monom m1)**_: Add m1 to this Polynom, only if its power is equal to this Monom's power, the result saved on this Polynom, then its add it to the Polynom and sort it by the bigger power.
-* _**public void subtract(Monom m1)**_: Substract m1 from this Polynom, only if its power is equal to this Monom's power, the result saved on this Polynom, then its add it to the Polynom and sort it by the bigger power.
-* _**public void multiply(Monom m1)**_: Multiply m1 with this Polynom, the result will save on this Polynom.
-* _**public void multiply(Polynom_able p1)**_: Multiply p1 with this Polynom, the result will save on this Polynom.
-* _**public boolean equals(Object obj)**_: Returns true if and only if obj is **logically** equal to this Polynom.  
+* _**public double f(double x)**_: Computes the y value in _x_ given.
+* _**public void add(Monom m1)**_: Add _m1_ to this Polynom, only if its power is equal to this Monom's power, the result saved on this Polynom, then its add it to the Polynom and sort it by the bigger power.
+* _**public void subtract(Monom m1)**_: Substract _m1_ from this Polynom, only if its power is equal to this Monom's power, the result saved on this Polynom, then its add it to the Polynom and sort it by the bigger power.
+* _**public void multiply(Monom m1)**_: Multiply _m1_ with this Polynom, the result will save on this Polynom.
+* _**public void multiply(Polynom_able p1)**_: Multiply _p1_ with this Polynom, the result will save on this Polynom.
+* _**public boolean equals(Object obj)**_: Returns true if and only if _obj_ is **logically** equal to this Polynom.  
 Equals between this Polynom and Monom is also valid.
 * _**public boolean isZero()**_: Returns true if and only if this Polynom is **logically** equal to 0.
-* _**public double root(double x0, double x1, double eps)**_: Returns x which its value is 0 (f(x)=0), between x0 and x1 with approximately of eps.
+* _**public double root(double x0, double x1, double eps)**_: Returns x which its value is 0 (f(x)=0), between _x0_ and _x1_ with approximately of _eps_.
 * _**public Polynom_able copy()**_: Returns deep copy of this Polynom.
 * _**public Polynom_able derivative()**_: Returns new Polynom_able contains this Polynom derivative.
-* _**public double area(double x0, double x1, double eps)**_: Computes Reimann's Integral between x0 and x1 with eps steps.
+* _**public double area(double x0, double x1, double eps)**_: Computes Reimann's Integral between _x0_ and _x1_ with _eps_ steps.
 * _**public Iterator<Monom\> iteretor()**_: Returns Monom iterator.
 * _**public String toString()**_: Prints the Polynom as "a1x^b1+a2x^b2..anx^bn".
 * _**public function initFromString(String s)**_: Returns function type object from a given string.
 
 ## ComplexFunction Class
-Polynom class implements **complex_function** interface.
+ComplexFunction class implements **complex_function** interface.
 
 Object variables:
 * _**function f1**_: Represents the left function of this Complex Function (f1).
 * _**function f2**_: Represents the right function of this Complex Function (f2).
-* _**Operation op**_: Represents the operation between f1 and f2. (can be Plus/Times/Divide/Max/Min/Comp/None/Error).
+* _**Operation op**_: Represents the operation between _f1_ and _f2_. (can be Plus/Times/Divide/Max/Min/Comp/None/Error).
 
 ### Constructors and methods implemented:
 * _**public ComplexFunction()**_: Default constructor, Initialize _f1_ as empty Polynom, _f2_ null, and _op_ is None.
@@ -85,3 +85,26 @@ Object variables:
 * _**public function left()**_: Returns the left function. (f1).
 * _**public function right()**_: Returns the right function. (f2).
 * _**public Operation getOp()**_: Returns the operation.
+
+## Functions_GUI Class
+Functions_GUI class implements **functions** interface.
+
+Object and static variables:
+* _LinkedList<function\> functions_: Represents a Linked List of functions to be draw.
+* _File f_.
+* _FileReader in_.
+* _FileWriter fw_.
+* _BufferedReader b_.
+* _Color[] Colors_: Contains a list of colors.
+
+### Constructors and methods implemented:
+* _public Functions_GUI()_: Initialize an object with empty Linked List of functions.
+* _public Functions_GUI(Collection<? extends function> c)_: Initialize an object with functions given from a _collection_.
+* _Collection interface methods_.
+* _public void initFromFile(String file)_: Initialize function to this object from a given _file_. (Throws IOExepction)
+* _public void saveToFile(String file)_: Save the object's functions on a _file_. (Create new file named "_file_" if isnt exist. Throws IOExpection).
+* _public void drawFunctions(int width, int height, Range rx, Range ry, int resolution)_: Draw the object's function on a graphic window by given parameters.
+* _public void drawFunctions(String json_\file)_: Draw the object's function on a graphic window by given parameters on _json file_.
+
+#### JsonParam - Inner Class
+Class that recives the parameter from the _json file_.
